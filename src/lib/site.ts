@@ -5,8 +5,7 @@ export const SITE = {
   thesis: "Give an operator a budget and a target.",
   subthesis: "Beacon allocates it across channels, builds the creative, and projects CAC — then reallocates as results come in.",
   author: "Varun Kulkarni",
-  github: "https://github.com/varunk130/beacon",
-  liveUrl: "https://beacon-acquisition.vercel.app",
+  github: "https://github.com/varunk130/ai-customer-acquisition",
   client: "Northwind",
 };
 
